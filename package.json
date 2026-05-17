@@ -1,0 +1,21 @@
+{
+  "name": "trinity",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Autonomous AI agent factory and marketplace",
+  "scripts": {
+    "dev": "npm run dev -w @trinity/command-center",
+    "build": "npm run build -w @trinity/command-center",
+    "lint": "npm run lint -w @trinity/command-center",
+    "typecheck": "npm run typecheck -w @trinity/command-center",
+    "autonomy": "npx tsx scripts/autonomy-worker.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@10.9.4",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}
